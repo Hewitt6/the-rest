@@ -11,3 +11,10 @@ Five nights in the same room: 4 months, 3 years, 7 years, 16 years, 74 years. Ab
 Tap, click or press space to pat. Hold to put down or to hold a hand.
 
 Everything is made in code while the page loads: the house, the people, every sound. No recordings, no image files, no trackers. Written with Claude Code; uses [three.js](https://threejs.org) (MIT, see `licenses.txt`).
+
+## Films
+- `trailer.mp4`: 35 seconds
+- `the-rest.mp4`: two and a half minutes of the game
+- `without-ears.mp4`: how an AI that cannot hear made a music game (4 minutes, all text on the picture)
+
+The sound in all three comes out of the game itself.
